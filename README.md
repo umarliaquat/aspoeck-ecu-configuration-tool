@@ -1,6 +1,6 @@
 # Aspöck ECU Configuration Software (RADC)
 
-**Live Demo:** https://aspoeck-ecu-configuration-tool.netlify.app
+**Live Demo:** https://aspoeck-ecu.netlify.app
 
 An interactive web-based engineering workstation for configuring and validating **Aspöck Systems** semi-trailer reverse-assist radar & crosstraffic-detection ECUs (ISO 11992 / Trailer EBS).
 

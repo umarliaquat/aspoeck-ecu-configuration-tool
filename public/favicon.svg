@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#14171D" />
+  <!-- Iconic Aspöck converging road-beam bars in brand yellow -->
+  <polygon points="8,49 8,57 29,26 27,26" fill="#FBB900" />
+  <polygon points="8,36 8,43 26,25 25,25" fill="#FBB900" />
+  <polygon points="8,24 8,30 25,24 24,24" fill="#FBB900" />
+  <polygon points="56,49 56,57 35,26 37,26" fill="#FBB900" />
+  <polygon points="56,36 56,43 38,25 39,25" fill="#FBB900" />
+  <polygon points="56,24 56,30 39,24 40,24" fill="#FBB900" />
+  <!-- Crisp top bar accent -->
+  <rect x="18" y="13" width="28" height="4.5" rx="2.25" fill="#FFFFFF" />
+</svg>
